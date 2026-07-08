@@ -14,3 +14,7 @@ below (check the appropriate directories for more specific licence details):
 * extra: System.map files for the provided kernel builds (`boot/COPYING.linux`),
   and dt-blob.dts (`boot/LICENCE.broadcom`)
 * modules: pre-built modules for kernel.img (`boot/COPYING.linux`)
+
+## Building
+
+Please note that this repo ships prebuilt binaries only. The source code for the kernel can be found at github.com/raspberrypi/linux and userland libraries at github.com/raspberrypi/userland.
